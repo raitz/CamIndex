@@ -1,0 +1,30 @@
+[2025-09-09 19:08:51] [GetulioVargas] Iniciando ffmpeg (segment) tentativa 1: ffmpeg -hide_banner -y -i https://video1.bjnet.com.br/nlSErT0wFBlpMB1ZIdQIOTr4bUHsYB/hls/admin/IjwXaoJBts/s.m3u8 -c ...
+[2025-09-09 19:08:51] [Ponte Estaiada] Iniciando ffmpeg (segment) tentativa 1: ffmpeg -hide_banner -y -i https://video1.bjnet.com.br/nlSErT0wFBlpMB1ZIdQIOTr4bUHsYB/hls/admin/nUstEoUDyg/s.m3u8 -c ...
+[2025-09-09 19:09:04] Parando gravação: GetulioVargas
+[2025-09-09 19:09:04] [GetulioVargas] Stop solicitado, saindo do loop de gravação.
+[2025-09-09 19:09:04] Nenhum segmento para processar em GetulioVargas
+[2025-09-09 19:09:04] [GetulioVargas] Gravação terminada. Segments encontrados: 1
+[2025-09-09 19:09:04] Parando gravação: Ponte Estaiada
+[2025-09-09 19:09:04] Nenhum segmento para processar em Ponte Estaiada
+[2025-09-09 19:09:04] [Ponte Estaiada] Stop solicitado, saindo do loop de gravação.
+[2025-09-09 19:09:04] [Ponte Estaiada] Gravação terminada. Segments encontrados: 1
+[2025-09-09 19:22:54] [Ponte Estaiada] Iniciando ffmpeg (segment) tentativa 1: ffmpeg -hide_banner -y -i https://video1.bjnet.com.br/nlSErT0wFBlpMB1ZIdQIOTr4bUHsYB/hls/admin/nUstEoUDyg/s.m3u8 -c ...
+[2025-09-09 19:22:56] [GetulioVargas] Iniciando ffmpeg (segment) tentativa 1: ffmpeg -hide_banner -y -i https://video1.bjnet.com.br/nlSErT0wFBlpMB1ZIdQIOTr4bUHsYB/hls/admin/IjwXaoJBts/s.m3u8 -c ...
+[2025-09-09 19:53:29] Parando gravação: GetulioVargas
+[2025-09-09 19:53:29] Nenhum segmento para processar em GetulioVargas
+[2025-09-09 19:53:29] [GetulioVargas] Stop solicitado, saindo do loop de gravação.
+[2025-09-09 19:53:29] [GetulioVargas] Gravação terminada. Segments encontrados: 1
+[2025-09-09 19:53:30] Parando gravação: Ponte Estaiada
+[2025-09-09 19:53:30] Nenhum segmento para processar em Ponte Estaiada
+[2025-09-09 19:53:30] [Ponte Estaiada] Stop solicitado, saindo do loop de gravação.
+[2025-09-09 19:53:30] [Ponte Estaiada] Gravação terminada. Segments encontrados: 1
+[2025-09-10 11:55:15] [GetulioVargas] Iniciando ffmpeg (segment) tentativa 1: ffmpeg -hide_banner -y -i https://video1.bjnet.com.br/nlSErT0wFBlpMB1ZIdQIOTr4bUHsYB/hls/admin/IjwXaoJBts/s.m3u8 -c ...
+[2025-09-10 11:55:15] [Ponte Estaiada] Iniciando ffmpeg (segment) tentativa 1: ffmpeg -hide_banner -y -i https://video1.bjnet.com.br/nlSErT0wFBlpMB1ZIdQIOTr4bUHsYB/hls/admin/nUstEoUDyg/s.m3u8 -c ...
+[2025-09-10 11:55:25] Parando gravação: GetulioVargas
+[2025-09-10 11:55:25] Nenhum segmento para processar em GetulioVargas
+[2025-09-10 11:55:25] Parando gravação: Ponte Estaiada
+[2025-09-10 11:55:25] Nenhum segmento para processar em Ponte Estaiada
+[2025-09-10 11:55:25] [GetulioVargas] Stop solicitado, saindo do loop de gravação.
+[2025-09-10 11:55:25] [Ponte Estaiada] Stop solicitado, saindo do loop de gravação.
+[2025-09-10 11:55:25] [GetulioVargas] Gravação terminada. Segments encontrados: 1
+[2025-09-10 11:55:25] [Ponte Estaiada] Gravação terminada. Segments encontrados: 1
